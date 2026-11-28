@@ -12,20 +12,22 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 8.0.** [Pulsar-8.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 9.0.** [Pulsar-9.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `f274a2033468f4b9692d2af38948ff0d6bf57c528378e5968843fddb4fe1f05c`
+SHA-256: `4f892697770d8f16bd9eabdfea8e06ec81cfe9b87070380e6fe1d51536bb03b2`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 8.0
+## What's new in 9.0
 
-- New section "Cache and stopping apps": pick apps with checkboxes
-- Cache cleaning after you leave an app (with a pause) and when the device turns on, a "Clean now" button, a log
-- Each app can get "Stop": after you leave it, the app is closed completely and frees memory
-- Data, accounts and app settings are not touched
-- If root or ADB is needed, the app shows a window with a button to the settings
-- Bug fixes
+- Data cleaning for chosen apps: its own switch and list, after you leave an app or when the device turns on, a "Clean data now" button. No commands or files needed, with a warning before cleaning
+- Share triggers: "Share" saves them to a file, "From file" adds someone else's (you see what is inside first, risky items are shown in red)
+- Explanations in settings are folded into item names, and settings remember where you were
+- Tap a number to type it; on TV the windows are larger and the monitor blocks can be reordered with the remote
+- The sleep timer warns 30 seconds ahead
+- Fixed: with Pulsar turned off, cleaning and autostart no longer run; going to the Samsung home screen counts as leaving an app, a permission window on top of it does not; the monitor strip no longer covers the Pulsar screen
+- With no buttons assigned, remote presses go straight to the system
+- Other bug fixes
 
 ## Features
 
@@ -43,6 +45,7 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 - **Assistant (AI, optional).** "Suggest" - describe in words what should happen, the app proposes a binding or rule. "Explain" - paste a ready technical command, the app tells you what it does (nothing is run). Works offline for common cases; for the rest, pick a service and paste your own key (Claude, OpenAI, Gemini, DeepSeek, Groq, OpenRouter, Mistral - Gemini, Groq, DeepSeek and OpenRouter give a free tier) or run it fully free on your own computer (Ollama / LM Studio).
 - **Anti-tamper.** A modified copy re-signed with someone else's key disables part of its features on its own (obfuscation + signature check at startup).
 - **Error log.** Crashes and failed bindings are logged on their own; send to support with one button, the email with the file attached is ready.
+- **App cache and data.** For chosen apps: clean the cache or all data after you leave them and when the device turns on, stop an app, a log (needs root or ADB).
 - **Backup.** Export and import all settings to a file.
 - **App autostart.** Chosen apps launch one by one when the device turns on (through root or ADB): pause before the first and between them, a mode for each app (on screen, in background, skip), a log of launches.
 - **Updates.** The app checks GitHub releases itself: a window with "What's new", Install or Later; the downloaded file is checked before installing.
