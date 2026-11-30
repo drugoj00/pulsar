@@ -12,17 +12,19 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 10.0.** [Pulsar-10.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 11.0.** [Pulsar-11.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `a30eb85772a6a0c54bcd45bd7b05b8abed8ba38f64bd286aa00e5e66feb66942`
+SHA-256: `a379fc122925bf1954723dd12172a68159525fa4438c25942ea4f3a62a590669`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 10.0
+## What's new in 11.0
 
-- "Check now" button for commands, macros and "My actions": runs them for real and shows the result (code, root or ADB, output)
-- "Command log": who started a command (button, trigger, check) and what came of it
-- Fixed: backup on devices without a file picker. On such TV boxes Pulsar now saves the backup to its own folder and restores it from there
+- "Check now" is now right in the "Triggers" and "Buttons" lists; the result appears under the line
+- "Clear the log" on the "Cache, data and stopping apps" tab
+- On Android 9 and older the backup made without a file window is also saved to "Downloads" and restored from there. The app asks for the storage permission
+- Fixed: The check button was hard to find: it was only in the edit window
+- Fixed: On Android 9 and older the backup made without a file window did not get into "Downloads"
 
 ## Features
 
@@ -31,7 +33,7 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 - **Interval timer.** Chains of timers: each has its own phases (work, rest…) and repeats, e.g. 30 s - 10 s × 15, then 2:10 - 0:15 - 2:00 - 0:10 × 3. Phase times, get-ready and repeats are set with counters (any number of seconds from 1). Every signal switches on and off separately; the program and each timer can have their own sound, volume and countdown beep pitch; sticks any number of seconds before the work ends; voice prompts, vibration, screen stays on. A graph of the program in a floating window and as a tile in the monitor; keeps running after the device reboots.
 - **Buttons.** Bind a single, double or long press of any remote, keyboard, air-mouse or mouse button to an action: launch an app, Home, Back, Recents, volume, media keys, a multi-step macro, a shell command (root or ADB), a TCP/HTTP request, a screenshot, reboot, lock the screen and more.
 - **Gestures.** Accelerometer gestures (shake, flip, tilt, spin) work without root or ADB. On-screen gestures, air mouse and mouse (right/left button held + move) need root or ADB.
-- **Triggers.** Rules "event → action" (boot, idle for a set time, app opened, screen off), 25 ready-made gesture/sensor templates to pick from, fields editable before saving. "Check now" runs a command, macro or "My action" for real and shows the result.
+- **Triggers.** Rules "event → action" (boot, idle for a set time, app opened, screen off), 25 ready-made gesture/sensor templates to pick from, fields editable before saving. "Check now", right in the "Triggers" and "Buttons" lists, runs a command, macro or "My action" for real and shows the result.
 - **AFR (frame-rate switching).** The screen switches to the playing video's frame rate on its own and switches back after - for TV boxes.
 - **Dock panel.** A strip of favourite apps that follows the screen on its own (shown over Pulsar and the home screen, hidden in other apps), its own background and transparency, icon order and alignment, reorder icons by holding (mouse/finger) or from the remote (hold OK + arrows).
 - **App lock.** Chosen apps only open with a PIN code (4-12 digits).
@@ -40,8 +42,8 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 - **Assistant (AI, optional).** "Suggest" - describe in words what should happen, the app proposes a binding or rule. "Explain" - paste a ready technical command, the app tells you what it does (nothing is run). Works offline for common cases; for the rest, pick a service and paste your own key (Claude, OpenAI, Gemini, DeepSeek, Groq, OpenRouter, Mistral - Gemini, Groq, DeepSeek and OpenRouter give a free tier) or run it fully free on your own computer (Ollama / LM Studio).
 - **Anti-tamper.** A modified copy re-signed with someone else's key disables part of its features on its own (obfuscation + signature check at startup).
 - **Error log.** Crashes and failed bindings are logged on their own; send to support with one button, the email with the file attached is ready.
-- **App cache and data.** For chosen apps: clean the cache or all data after you leave them and when the device turns on, stop an app, a log (needs root or ADB).
-- **Backup.** Export and import all settings to a file. On devices without a file picker the copy is saved to the app folder and restored from there.
+- **App cache and data.** For chosen apps: clean the cache or all data after you leave them and when the device turns on, stop an app, a log that can be cleared (needs root or ADB).
+- **Backup.** Export and import all settings to a file. On devices without a file picker the copy is saved to the app folder and to "Downloads" (Android 9 and older asks for the storage permission) and restored from there.
 - **App autostart.** Chosen apps launch one by one when the device turns on (through root or ADB): pause before the first and between them, a mode for each app (on screen, in background, skip), a log of launches.
 - **Updates.** The app checks GitHub releases itself: a window with "What's new", Install or Later; the downloaded file is checked before installing.
 - **Settings.** Theme (auto, light, dark), language (Russian, Ukrainian, English), interface size (scales on its own on car screens with low density), click sound.
