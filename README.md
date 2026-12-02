@@ -12,21 +12,20 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 12.0.** [Pulsar-12.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 13.0.** [Pulsar-13.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `03215e67d17058de9e2c51c7170a135e798a394d54b5d9d339d873cb82acc2c0`
+SHA-256: `4b91310bfcdd787530fc7b408eb55cfe109df415501c8d5aa2041aacd51eb3c7`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 12.0
+## What's new in 13.0
 
-- The "Launch the last used app from the list" action now has a clear app whitelist: apps are ticked with checkboxes, icons and names are shown, any app can be removed
-- The whitelist opens with a button right under the trigger or the remote button
-- If the same list is used somewhere else, Pulsar offers to change it everywhere
-- Fixed: The "Device booted" trigger could fail to fire after a reboot
-- Fixed: An action assigned to a remote button did not remember opened apps
-- Fixed: An app from outside its own list could be launched
-- Fixed: An app from the list was launched twice in a row: now it is launched again only if it did not open the first time
+“Enable automatically” no longer closes the app on TV boxes without the “Accessibility” screen  
+The button tries in order the settings-write permission, root and ADB, and if nothing is available it explains what to do  
+Other accessibility services are not turned off  
+Settings backups with date and time, with their own list  
+In landscape the sections are on the left, windows are split into two halves  
+Fixed: sliders did not change with the remote, the “every day at HH:MM” rule fired every minute, the service could freeze on an Android 16 TV
 
 ## Features
 
@@ -45,7 +44,7 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 - **Anti-tamper.** A modified copy re-signed with someone else's key disables part of its features on its own (obfuscation + signature check at startup).
 - **Error log.** Crashes and failed bindings are logged on their own; send to support with one button, the email with the file attached is ready.
 - **App cache and data.** For chosen apps: clean the cache or all data after you leave them and when the device turns on, stop an app, a log that can be cleared (needs root or ADB).
-- **Backup.** Export and import all settings to a file. On devices without a file picker the copy is saved to the app folder and to "Downloads" (Android 9 and older asks for the storage permission) and restored from there.
+- **Backup.** Export and import all settings to a file with the date and time in its name. The copy is saved to the app folder and to "Downloads" (Android 9 and older asks for the storage permission); restoring offers a list of found copies, newest first, the system file picker is the fallback.
 - **App autostart.** Chosen apps launch one by one when the device turns on (through root or ADB): pause before the first and between them, a mode for each app (on screen, in background, skip), a log of launches.
 - **Updates.** The app checks GitHub releases itself: a window with "What's new", Install or Later; the downloaded file is checked before installing.
 - **Settings.** Theme (auto, light, dark), language (Russian, Ukrainian, English), interface size (scales on its own on car screens with low density), click sound.
