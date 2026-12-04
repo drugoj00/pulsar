@@ -12,20 +12,15 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 13.0.** [Pulsar-13.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 14.0.** [Pulsar-14.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `4b91310bfcdd787530fc7b408eb55cfe109df415501c8d5aa2041aacd51eb3c7`
+SHA-256: `57ed840cc2a5adf4fc6cb529e0097b3ac557fc30a348df43f9d632c3de1629ac`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 13.0
+## What's new in 14.0
 
-“Enable automatically” no longer closes the app on TV boxes without the “Accessibility” screen  
-The button tries in order the settings-write permission, root and ADB, and if nothing is available it explains what to do  
-Other accessibility services are not turned off  
-Settings backups with date and time, with their own list  
-In landscape the sections are on the left, windows are split into two halves  
-Fixed: sliders did not change with the remote, the “every day at HH:MM” rule fired every minute, the service could freeze on an Android 16 TV
+Fixed: automatic cache cleaning on Android 14 and older erased all data of the apps, now only the cache is erased
 
 ## Features
 
