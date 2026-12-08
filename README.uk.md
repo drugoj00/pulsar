@@ -12,15 +12,18 @@ Pulsar - це пульс пристрою на екрані: плаваючий 
 
 ## Завантажити
 
-**Версія 14.0.** [Pulsar-14.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Усі релізи](https://github.com/drugoj00/pulsar/releases)
+**Версія 15.0.** [Pulsar-15.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Усі релізи](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `57ed840cc2a5adf4fc6cb529e0097b3ac557fc30a348df43f9d632c3de1629ac`
+SHA-256: `841ececf032b7f228c82df545981366aa7977d25d1b83bd4a84b76cb82dcd001`
 
 У Google Play програми немає: завантажуй APK тут. Android може попередити про встановлення з невідомого джерела.
 
-## Що нового в 14.0
+## Що нового в 15.0
 
-Виправлено: автоочищення кешу на Android 14 і старіших стирало всі дані застосунків, тепер стирається лише кеш
+Виправлено:
+
+- Монітор FPS показував 0, коли в плеєрі йшло відео, тепер показує частоту відео
+- На Android 14 і новіших автопідлаштування частоти не знаходило відеошар
 
 ## Можливості
 

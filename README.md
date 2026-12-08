@@ -12,15 +12,18 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 14.0.** [Pulsar-14.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 15.0.** [Pulsar-15.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `57ed840cc2a5adf4fc6cb529e0097b3ac557fc30a348df43f9d632c3de1629ac`
+SHA-256: `841ececf032b7f228c82df545981366aa7977d25d1b83bd4a84b76cb82dcd001`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 14.0
+## What's new in 15.0
 
-Fixed: automatic cache cleaning on Android 14 and older erased all data of the apps, now only the cache is erased
+Fixed:
+
+- FPS monitor showed 0 while a video was playing in a player, now it shows the video frame rate
+- On Android 14 and newer frame rate auto adjustment could not find the video layer
 
 ## Features
 
