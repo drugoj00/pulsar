@@ -12,17 +12,16 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 16.0.** [Pulsar-16.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 17.0.** [Pulsar-17.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `ad4ec88112b1e38e5c750b16d04afbd2b6648e9d02da6069d783b37246c84e1d`
+SHA-256: `3aa23352b23e743e559abca9bad750b5e2f78510ae0b4cfc38e49ad4fde651e5`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 16.0
+## What's new in 17.0
 
 **Fixed:**  
-The connection on port 5555 is now restored by itself after an update and a reboot, so CPU load, FPS, frequency and temperature no longer disappear from the monitor  
-After installing this version connect on port 5555 once, from then on the app does it itself
+CPU temperature is now shown on set-top boxes where the sensor zone has a non-standard name (it used to show a dash)
 
 ## Features
 
