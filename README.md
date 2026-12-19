@@ -12,16 +12,32 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 17.0.** [Pulsar-17.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 18.0.** [Pulsar-18.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `3aa23352b23e743e559abca9bad750b5e2f78510ae0b4cfc38e49ad4fde651e5`
+SHA-256: `9807b6798ea38364461d97226395e5da45bd7ba01c984043cb3374f6c0df7b32`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 17.0
+## What's new in 18.0
+
+Turn on, turn off and toggle actions for bindings  
+"Sound off" and "sound on" as separate actions  
+"Test now" button for intent, button, HTTP and TCP actions  
+HTTP action with method, headers and body; paste from text (cURL, JSON, intent URI, am start)  
+Swipe by cursor and cursor hover  
+"Press and hold" and "release" a point on the screen  
+Shortcuts of other apps as actions  
+Custom menus made of buttons: single, long and double press, auto-close timer, colors, list or row  
+Export of an action, menu and macro as a cURL command  
+Command to another Pulsar, with clear errors if it is unavailable  
+Web interface: bindings, actions, macros, menus, test, cURL, ADB pairing  
+Silent update installation via root or ADB, by setting  
+"Fix permissions" button turns off battery saving  
+The monitor shows the open app and the weather  
+A prompt to install the Papirus keyboard and a "Switch keyboard" action
 
 **Fixed:**  
-CPU temperature is now shown on set-top boxes where the sensor zone has a non-standard name (it used to show a dash)
+Installation via root or ADB (self-update and Papirus) did not read the file on new Android
 
 ## Features
 
