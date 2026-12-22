@@ -12,32 +12,15 @@ Pulsar is the device's pulse on screen: a floating load monitor and live real-ti
 
 ## Download
 
-**Version 18.0.** [Pulsar-18.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
+**Version 19.0.** [Pulsar-19.0.apk](https://github.com/drugoj00/pulsar/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/pulsar/releases)
 
-SHA-256: `9807b6798ea38364461d97226395e5da45bd7ba01c984043cb3374f6c0df7b32`
+SHA-256: `b53436df6fa89d46161ab5353dce123ebb0cf480d93c82666c8015a485ccab42`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 18.0
+## What's new in 19.0
 
-Turn on, turn off and toggle actions for bindings  
-"Sound off" and "sound on" as separate actions  
-"Test now" button for intent, button, HTTP and TCP actions  
-HTTP action with method, headers and body; paste from text (cURL, JSON, intent URI, am start)  
-Swipe by cursor and cursor hover  
-"Press and hold" and "release" a point on the screen  
-Shortcuts of other apps as actions  
-Custom menus made of buttons: single, long and double press, auto-close timer, colors, list or row  
-Export of an action, menu and macro as a cURL command  
-Command to another Pulsar, with clear errors if it is unavailable  
-Web interface: bindings, actions, macros, menus, test, cURL, ADB pairing  
-Silent update installation via root or ADB, by setting  
-"Fix permissions" button turns off battery saving  
-The monitor shows the open app and the weather  
-A prompt to install the Papirus keyboard and a "Switch keyboard" action
-
-**Fixed:**  
-Installation via root or ADB (self-update and Papirus) did not read the file on new Android
+Custom language: translate the interface into any language, including automatic translation
 
 ## Features
 
@@ -59,7 +42,7 @@ Installation via root or ADB (self-update and Papirus) did not read the file on 
 - **Backup.** Export and import all settings to a file with the date and time in its name. The copy is saved to the app folder and to "Downloads" (Android 9 and older asks for the storage permission); restoring offers a list of found copies, newest first, the system file picker is the fallback.
 - **App autostart.** Chosen apps launch one by one when the device turns on (through root or ADB): pause before the first and between them, a mode for each app (on screen, in background, skip), a log of launches.
 - **Updates.** The app checks GitHub releases itself: a window with "What's new", Install or Later; the downloaded file is checked before installing.
-- **Settings.** Theme (auto, light, dark), language (Russian, Ukrainian, English), interface size (scales on its own on car screens with low density), click sound.
+- **Settings.** Theme (auto, light, dark), language (Russian, Ukrainian, English, or your own: any language, with automatic translation), interface size (scales on its own on car screens with low density), click sound.
 - **Free.** No ads.
 
 ## Requirements
